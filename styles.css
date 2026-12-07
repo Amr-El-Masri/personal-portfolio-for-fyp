@@ -1757,3 +1757,150 @@ em { font-style: normal; color: var(--gold-1); }
   .status-dot { animation: none; }
   .hero-scroll-line::after { animation: none; transform: scaleX(0.55); }
 }
+
+
+/* ═══ 19 · FYP PORTFOLIO ADDITIONS ═════════════════════════════════════════
+   Final Year Project, Highlights and Reflection sections.
+   Same tokens and components as the rest of the page.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+.txt-link {
+  color: var(--gold-1);
+  text-decoration: underline;
+  text-decoration-color: var(--gold-a24);
+  text-underline-offset: 3px;
+}
+.txt-link:hover { text-decoration-color: var(--gold); }
+
+/* — Screenshots — */
+.shots { display: grid; gap: 14px; margin-top: 24px; }
+.shots figure { margin: 0; }
+.shots a { display: block; }
+.shots img {
+  width: 100%;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r);
+  transition: border-color var(--t) var(--ease-io);
+}
+.shots a:hover img { border-color: var(--gold-2); }
+.shots figcaption {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+.shots--phones { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 800px; }
+@media (min-width: 640px) { .shots--phones { gap: 24px; } }
+
+/* — Bar chart — */
+.bars { display: grid; gap: 10px; max-width: 760px; margin-top: 20px; }
+.bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 4px 12px;
+  font-size: 0.875rem;
+}
+.bar span { grid-column: 1 / -1; color: var(--text-2); }
+.bar i {
+  display: block;
+  height: 12px;
+  border-radius: 2px;
+  background: linear-gradient(var(--text-3), var(--text-3)) 0 0 / var(--v) 100% no-repeat, var(--ink-900);
+}
+.bar b { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 500; color: var(--text-1); }
+.bar.is-pick i { background: linear-gradient(var(--gold), var(--gold)) 0 0 / var(--v) 100% no-repeat, var(--ink-900); }
+.bar.is-pick span, .bar.is-pick b { color: var(--gold-1); }
+@media (min-width: 640px) {
+  .bar { grid-template-columns: 190px minmax(0, 1fr) 44px; }
+  .bar span { grid-column: auto; }
+}
+
+@media (min-width: 900px) {
+  .outcome--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* — Reflection columns inside a case study — */
+.reflect { display: grid; gap: 26px; }
+.reflect h5 { font-size: 1.0625rem; margin-bottom: 8px; }
+.reflect p { font-size: 0.9375rem; }
+@media (min-width: 900px) {
+  .reflect { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+}
+
+/* — Highlights — */
+.hl-grid { display: grid; gap: 32px; }
+.hl { display: flex; flex-direction: column; }
+.hl-img {
+  display: block;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 18px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r);
+  background: #fff;
+  overflow: hidden;
+  transition: border-color var(--t) var(--ease-io);
+}
+.hl-img:hover { border-color: var(--gold-2); }
+.hl-img img { width: 100%; height: 100%; object-fit: contain; }
+.hl-img[href^="http"] { background: var(--ink-900); }
+.hl h3 { font-size: 1.1875rem; margin-bottom: 10px; }
+.hl p { font-size: 0.9375rem; }
+.hl-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 6px;
+  font-size: 0.875rem;
+  color: var(--gold-1);
+}
+.hl-link:hover { color: var(--gold); }
+@media (min-width: 820px) {
+  .hl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* — The thread through the projects — */
+.thread { display: grid; gap: 28px; margin-bottom: clamp(44px, 7vw, 72px); }
+.thread li { padding-top: 18px; border-top: 1px solid var(--gold-2); }
+.thread-when {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.8125rem;
+  color: var(--text-3);
+}
+.thread h3 { font-size: 1.125rem; margin-bottom: 10px; }
+.thread p { font-size: 0.9375rem; }
+@media (min-width: 640px) { .thread { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .thread { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; } }
+
+.grow-grid { display: grid; gap: 14px; }
+.grow {
+  padding: clamp(22px, 4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--ink-800);
+}
+.grow h3 { font-size: 1.1875rem; margin-bottom: 16px; }
+.grow p, .grow .list { font-size: 0.9375rem; }
+.grow p + p { margin-top: 14px; }
+@media (min-width: 900px) { .grow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* — What each project taught me, on its card — */
+.pcard .pcard-learn {
+  padding-left: 14px;
+  border-left: 1px solid var(--gold-2);
+  font-size: 0.875rem;
+}
+.pcard-learn b { color: var(--gold-1); font-weight: 500; }
+
+@media (min-width: 760px) {
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-group--wide { grid-column: 1 / -1; }
+}
+
+/* — Nine menu items need a tighter row on narrow laptops — */
+@media (max-width: 1140px) {
+  .nav-list { gap: 14px; }
+  .nav-list a { letter-spacing: 0.02em; }
+}

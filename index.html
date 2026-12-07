@@ -7,6 +7,8 @@
   <meta name="description" content="Amr El Masri — Computer Science and Engineering at AUB (AI &amp; Data Science track). Backend and AI systems engineering, NLP research, hardware design, and full-stack development." />
   <meta name="theme-color" content="#08090b" />
   <meta name="color-scheme" content="dark" />
+  <!-- Course copy: search results should keep pointing at the main portfolio -->
+  <meta name="robots" content="noindex" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -50,8 +52,11 @@
     <nav class="nav" aria-label="Primary">
       <ul class="nav-list">
         <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#fyp">FYP</a></li>
+        <li><a href="#experience">Internship</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#reflection">Reflection</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -71,12 +76,15 @@
 <nav class="mnav" id="mnav" aria-label="Mobile" aria-hidden="true">
   <button class="mnav-close" id="mnav-close" aria-label="Close menu">✕</button>
   <ul class="mnav-list">
-    <li><a href="#about"      style="--i:1"><i>01</i>About</a></li>
-    <li><a href="#experience" style="--i:2"><i>02</i>Experience</a></li>
-    <li><a href="#projects"   style="--i:3"><i>03</i>Projects</a></li>
-    <li><a href="#education"  style="--i:4"><i>04</i>Education</a></li>
-    <li><a href="#skills"     style="--i:5"><i>05</i>Skills</a></li>
-    <li><a href="#contact"    style="--i:6"><i>06</i>Contact</a></li>
+    <li><a href="#about" style="--i:1"><i>01</i>About</a></li>
+    <li><a href="#fyp" style="--i:2"><i>02</i>Final Year Project</a></li>
+    <li><a href="#experience" style="--i:3"><i>03</i>Internship</a></li>
+    <li><a href="#projects" style="--i:4"><i>04</i>Projects</a></li>
+    <li><a href="#highlights" style="--i:5"><i>05</i>Highlights</a></li>
+    <li><a href="#reflection" style="--i:6"><i>06</i>Reflection</a></li>
+    <li><a href="#education" style="--i:7"><i>07</i>Education</a></li>
+    <li><a href="#skills" style="--i:8"><i>08</i>Skills</a></li>
+    <li><a href="#contact" style="--i:9"><i>09</i>Contact</a></li>
   </ul>
   <div class="mnav-foot">
     <a href="mailto:almasriamr1@gmail.com">almasriamr1@gmail.com</a>
@@ -118,8 +126,7 @@
 
           <div class="hero-actions">
             <a href="#projects" class="btn btn--primary">View My Work</a>
-            <!-- REPLACE: swap href with your actual CV file path, e.g. "files/Amr_El_Masri_CV.pdf" -->
-            <a href="YOUR_CV_HERE.pdf" class="btn btn--ghost" target="_blank" rel="noopener" download>Download CV</a>
+            <a href="#fyp" class="btn btn--ghost">Final Year Project</a>
           </div>
 
           <div class="hero-badges">
@@ -170,6 +177,11 @@
             a pipelined hardware decoder, evaluating LLM robustness, or building full-stack
             applications, I bring the same rigor and enthusiasm to every challenge.
           </p>
+          <p>
+            This portfolio follows my work up to my final year: an AI tour guide for Lebanon, an
+            internship at Toters, eight projects, and what they taught me about building AI that
+            people can trust.
+          </p>
           <div class="chips">
             <span class="chip">Machine Learning</span>
             <span class="chip">Computer Architecture</span>
@@ -191,12 +203,201 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════════════════ EXPERIENCE ══ -->
-  <section class="section section--alt" id="experience">
+  <!-- ═════════════════════════════════════════════ FINAL YEAR PROJECT ══ -->
+  <section class="section section--alt" id="fyp">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="sec-index">02 — Experience</span>
-        <h2 class="sec-title">Professional Experience</h2>
+        <span class="sec-index">02 — Final Year Project</span>
+        <h2 class="sec-title">Lebanon AI Tour Guide</h2>
+        <p class="sec-lead">
+          A voice guide for Lebanese heritage sites. It answers visitors in English or Arabic, shows
+          the source behind its answer, and says so when it doesn't know.
+        </p>
+        <div class="sec-rule"></div>
+      </div>
+
+      <article class="case">
+        <span class="case-flag">In progress</span>
+
+        <header class="case-head">
+          <h3 class="case-role">AI guide backend and API</h3>
+          <div class="case-meta">
+            <span class="case-company">EECE 501, American University of Beirut</span>
+            <span class="case-date">Sep 2026 – May 2027</span>
+          </div>
+        </header>
+
+        <p class="case-intro">
+          I'm building it with Reem Saab, Line Faour and Batoul Hachem, advised by Dr. Chehab. Reem leads
+          the knowledge base, Line the mobile app, and Batoul photo recognition and offline packs.
+          <em>I own the part that answers questions</em>, and the API the four of us build against.
+        </p>
+
+        <div class="case-block">
+          <h4 class="case-h">The problem</h4>
+          <p>
+            AI assistants can sound certain even when they are wrong. In a 2025 study by the
+            <a class="txt-link" href="https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste" target="_blank" rel="noopener">European Broadcasting Union and the BBC</a>,
+            45% of AI answers to news questions had at least one significant issue. A visitor standing in
+            front of a ruin has no easy way to check, so a confident mistake becomes the history they take home.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">How it answers</h4>
+          <div class="pipe" role="img"
+               aria-label="Answer pipeline: the question is turned into a vector, the five closest checked facts are retrieved with nearby ones favoured, the language model answers only from those facts, and the reply shows its source or says it does not know.">
+            <div class="pipe-stage">
+              <span class="pipe-n">01</span>
+              <span class="pipe-t">Understand</span>
+              <span class="pipe-d">Turn the question into a vector, in English or Arabic</span>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+            <div class="pipe-stage">
+              <span class="pipe-n">02</span>
+              <span class="pipe-t">Retrieve</span>
+              <span class="pipe-d">Find the five closest checked facts, favouring the place the visitor is at</span>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+            <div class="pipe-stage">
+              <span class="pipe-n">03</span>
+              <span class="pipe-t">Answer</span>
+              <span class="pipe-d">Tell the language model to use only those facts</span>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+            <div class="pipe-stage">
+              <span class="pipe-n">04</span>
+              <span class="pipe-t">Cite or decline</span>
+              <span class="pipe-d">Show the source, or say “I don't know”</span>
+            </div>
+          </div>
+
+          <div class="shots shots--phones">
+            <figure>
+              <a href="images/fyp_chat_english.jpg" target="_blank" rel="noopener"><img src="images/fyp_chat_english.jpg" alt="The guide answers “Who built this castle?” in English and shows its source" width="640" height="1385" loading="lazy"></a>
+              <figcaption>An answer with its source</figcaption>
+            </figure>
+            <figure>
+              <a href="images/fyp_chat_arabic.jpg" target="_blank" rel="noopener"><img src="images/fyp_chat_arabic.jpg" alt="The guide answers the same question in Arabic" width="640" height="1385" loading="lazy"></a>
+              <figcaption>The same question in Arabic</figcaption>
+            </figure>
+            <figure>
+              <a href="images/fyp_chat_dont_know.jpg" target="_blank" rel="noopener"><img src="images/fyp_chat_dont_know.jpg" alt="Asked for a 2025 visitor count it doesn't have, the guide says it doesn't know" width="640" height="1385" loading="lazy"></a>
+              <figcaption>No fact, so no guess</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">From a paper document to a cited answer</h4>
+          <p>
+            The guide relies on facts we have checked, so its knowledge has to keep growing. I proposed a
+            portal where municipalities and archives can upload documents, and built the step that reads
+            each page and suggests facts. Every suggestion points to the exact passage it came from, and
+            a person approves or rejects it.
+          </p>
+          <div class="shots">
+            <figure>
+              <a href="images/fyp_review_desk.jpg" target="_blank" rel="noopener"><img src="images/fyp_review_desk.jpg" alt="The review desk: a highlighted passage on the scanned page beside the fact proposed from it" width="1800" height="840" loading="lazy"></a>
+              <figcaption>The review desk, built by the team: the passage on the left, the proposed fact on the right. The page is a made-up test document.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">What I did</h4>
+          <ul class="list case-list">
+            <li>Published the API contract in the first week of building, with mock responses, so the app could be built before the backend was ready.</li>
+            <li>Built question answering over our checked facts, with sources, visit memory and rules for declining.</li>
+            <li>Built the document-reading pipeline and tested it on 16 synthetic archive documents. It found 89% of the expected facts, and 80% of those in Arabic.</li>
+            <li>Compared language, embedding and document-reading models on our own test questions and documents before choosing.</li>
+            <li>Set up the project plan in Jira, reviewed teammates' code, and prepared the consent form for Sofar, our second pilot site.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Choosing by measurement</h4>
+          <p>
+            Our first embedding model put the right fact in the top five results for 77% of 194 generated
+            test questions. I compared alternatives on the same questions, and we switched.
+          </p>
+          <div class="bars" role="img" aria-label="Right fact in the top five results: OpenAI large 92 percent, Qwen3 8B 91 percent, Gemini 001 84 percent, BGE-M3, our first choice, 77 percent, OpenAI small 74 percent.">
+            <div class="bar is-pick"><span>OpenAI large (chosen)</span><i style="--v:92%"></i><b>92%</b></div>
+            <div class="bar"><span>Qwen3 8B</span><i style="--v:91%"></i><b>91%</b></div>
+            <div class="bar"><span>Gemini 001</span><i style="--v:84%"></i><b>84%</b></div>
+            <div class="bar"><span>BGE-M3 (our first)</span><i style="--v:77%"></i><b>77%</b></div>
+            <div class="bar"><span>OpenAI small</span><i style="--v:74%"></i><b>74%</b></div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Where it stands</h4>
+          <div class="outcome outcome--3">
+            <div class="outcome-tile">
+              <div class="outcome-num">224 facts</div>
+              <p class="outcome-txt">Checked by a person, in English and Arabic, for 15 places in Byblos and Sofar.</p>
+            </div>
+            <div class="outcome-tile">
+              <div class="outcome-num">20 of 20</div>
+              <p class="outcome-txt">Trick questions correctly declined in our latest development test.</p>
+            </div>
+            <div class="outcome-tile">
+              <div class="outcome-num">Next: the field</div>
+              <p class="outcome-txt">A comparison with ChatGPT and Gemini on 200 unseen questions, real Sofar documents, and a test with 10 to 15 visitors.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Reflection</h4>
+          <div class="reflect">
+            <div>
+              <h5>Letting go of the first idea</h5>
+              <p>
+                We didn't start with a tour guide. For the first weeks I built experiments on how AI agents
+                drift from their own plans. The results suggested the effect was too weak to carry a
+                project, so after meeting Dr. Chehab we changed topic. This time I built a small prototype,
+                demoed it to him, and checked what already existed before we started building.
+              </p>
+            </div>
+            <div>
+              <h5>What teammates saw that I didn't</h5>
+              <p>
+                When I wrote the rules for declining questions, Reem found a path where text from a web
+                search could reach the visitor without our safety checks. Batoul noticed that my first
+                portal API gave reviewers no way to judge photos one by one. Both were right, and both
+                changed the design. The best reviewer is often the person who will use the code.
+              </p>
+            </div>
+            <div>
+              <h5>Responsibility to the people in the story</h5>
+              <p>
+                Heritage belongs to communities, and sources disagree. That is why a person approves every
+                fact, the design flags conflicts for the reviewer, and the guide names an institution when
+                it uses its material. Meeting the Ministry of Tourism with my team also showed me that
+                good data depends on partnerships as well as engineering.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Technologies</h4>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL + pgvector</span><span class="tag">RAG</span><span class="tag">OCR</span><span class="tag">OpenAPI</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Jira</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════ EXPERIENCE ══ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">03 — Internship</span>
+        <h2 class="sec-title">Internship &amp; Experience</h2>
         <div class="sec-rule"></div>
       </div>
 
@@ -208,8 +409,7 @@
           <h3 class="case-role">Software Engineering Intern</h3>
           <div class="case-meta">
             <span class="case-company">Toters</span>
-            <!-- DATES: replace "Most recent" with the actual period, e.g. "Jun – Sep 2026" -->
-            <span class="case-date">Most recent</span>
+            <span class="case-date">Jun – Aug 2026, EECE 500</span>
           </div>
         </header>
 
@@ -349,6 +549,38 @@
             </div>
           </div>
         </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Reflection</h4>
+          <div class="reflect">
+            <div>
+              <h5>From the classroom to a real system</h5>
+              <p>
+                I had studied the mathematics and machine learning behind vector search. At Toters I
+                learned how much depends on the choices around it: which embedding model, how long each
+                piece of text is, and how much the pieces overlap. I tried different values, measured the
+                results, and kept what worked.
+              </p>
+            </div>
+            <div>
+              <h5>Learning from failed attempts</h5>
+              <p>
+                There was no standard recipe for the knowledge graph. I read papers, tried several
+                approaches, watched many of them fail, and worked out why. The code for one algorithm was
+                written in Rust, so I learned enough Rust to connect it to our Python code.
+              </p>
+            </div>
+            <div>
+              <h5>Thinking about who is affected</h5>
+              <p>
+                An assistant that knows a whole company could show people things they shouldn't see. I
+                applied role-based permissions inside the search itself, so restricted text is left out
+                before an answer is written. Talking with my mentors and other engineers also showed me
+                how experienced people approach a problem.
+              </p>
+            </div>
+          </div>
+        </div>
       </article>
 
       <!-- ── Other experience ──────────────────────────────────────── -->
@@ -386,10 +618,10 @@
 
 
   <!-- ════════════════════════════════════════════════════ PROJECTS ══ -->
-  <section class="section" id="projects">
+  <section class="section section--alt" id="projects">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="sec-index">03 — Projects</span>
+        <span class="sec-index">04 — Projects</span>
         <h2 class="sec-title">Selected Work</h2>
         <p class="sec-lead">
           Eight projects spanning production full-stack systems, AI research, networked applications,
@@ -415,6 +647,7 @@
           <span class="pcard-num">01</span>
           <h3>KourseKit</h3>
           <p>Full-stack university toolkit for AUB students — live on Railway with course reviews, a forum, AI content moderation, and a web scraper that auto-ingests the entire AUB course catalogue.</p>
+          <p class="pcard-learn"><b>What I learned:</b> A word list can't judge context. The filter needed a different prompt for a forum post than for a professor review, and a safe default when the AI fails.</p>
           <div class="tags">
             <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">OpenAI API</span>
           </div>
@@ -428,6 +661,7 @@
           <span class="pcard-num">02</span>
           <h3>Exchange Rate Software System</h3>
           <p>Multi-platform USD/LBP tracking system with 50+ REST endpoints, P2P trading marketplace, real-time outlier detection, alert engine, and an admin audit panel — built solo across backend, web, desktop, and mobile.</p>
+          <p class="pcard-learn"><b>What I learned:</b> A clear API pays back. One backend served the web, desktop and mobile apps.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">JWT</span>
           </div>
@@ -441,6 +675,7 @@
           <span class="pcard-num">03</span>
           <h3>LLM Robustness Evaluation Pipeline</h3>
           <p>Multi-metric benchmarking pipeline for LLaMA 8B &amp; 70B across self-consistency, fact precision, and bias robustness — demonstrating why single-metric evaluation of LLMs is fundamentally insufficient.</p>
+          <p class="pcard-learn"><b>What I learned:</b> A model can be confident and wrong. That finding shaped how my FYP cites sources and declines.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Hugging Face</span><span class="tag">AI Safety</span>
           </div>
@@ -454,6 +689,7 @@
           <span class="pcard-num">04</span>
           <h3>AlphaLabLite</h3>
           <p>Timeseries transformation engine for a fintech internship assessment — custom script language, clean layered architecture, dual REST API + CLI interface, and real financial indicators including portfolio simulation.</p>
+          <p class="pcard-learn"><b>What I learned:</b> Keep the logic separate from the interface. The API and the command line share one core, so a fix is made once.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Financial Engineering</span>
           </div>
@@ -467,6 +703,7 @@
           <span class="pcard-num">05</span>
           <h3>Political &amp; Economic Uncertainty and US Fertility</h3>
           <p>Data science capstone investigating whether political polarization and economic uncertainty suppress US birth rates — full ML pipeline across 9 datasets, custom EPU composite index, and 4 models with LOO-CV.</p>
+          <p class="pcard-learn"><b>What I learned:</b> A correlation of −0.76 can be mostly a shared trend over time. Check for one before trusting the chart.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">Data Science</span><span class="tag">scikit-learn</span><span class="tag">statsmodels</span>
           </div>
@@ -480,6 +717,7 @@
           <span class="pcard-num">06</span>
           <h3>AUBoutique Marketplace</h3>
           <p>Full-stack university marketplace with peer-to-peer messaging, a multithreaded TCP server, chunked image transfer, and secure authentication.</p>
+          <p class="pcard-learn"><b>What I learned:</b> TCP sends a stream, not messages. Sending a file's size before its data made networking theory concrete.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">TCP/IP</span><span class="tag">SQLite</span><span class="tag">Multithreading</span>
           </div>
@@ -493,6 +731,7 @@
           <span class="pcard-num">07</span>
           <h3>GRAND Decoder</h3>
           <p>Hardware implementation of the GRAND error-correction algorithm in Verilog, with both a sequential baseline and a five-stage pipelined datapath.</p>
+          <p class="pcard-learn"><b>What I learned:</b> Pipelining improves throughput, not the speed of a single message. The hard part was keeping data aligned between stages.</p>
           <div class="tags">
             <span class="tag">Verilog</span><span class="tag">RISC-V</span><span class="tag">Hardware</span>
           </div>
@@ -506,6 +745,7 @@
           <span class="pcard-num">08</span>
           <h3>Personal Portfolio Website</h3>
           <p>This site — a hand-built static portfolio with an interactive canvas hero, no framework and no build step.</p>
+          <p class="pcard-learn"><b>What I learned:</b> Without a framework, keyboard access, focus and scrolling are my job, not a library's.</p>
           <div class="tags">
             <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
           </div>
@@ -519,11 +759,116 @@
   </section>
 
 
-  <!-- ═══════════════════════════════════════════════════ EDUCATION ══ -->
-  <section class="section section--alt" id="education">
+  <!-- ══════════════════════════════════════════════════ HIGHLIGHTS ══ -->
+  <section class="section" id="highlights">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="sec-index">04 — Education</span>
+        <span class="sec-index">05 — Highlights</span>
+        <h2 class="sec-title">Moments I'm Proud Of</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="hl-grid">
+        <article class="hl reveal">
+          <a class="hl-img" href="images/honor_list_spring_2025.jpg" target="_blank" rel="noopener"><img src="images/honor_list_spring_2025.jpg" alt="Dean's Honor List certificate, Spring 2024–2025" width="1400" height="1082" loading="lazy"></a>
+          <h3>Dean's Honor List, all terms</h3>
+          <p>I hold a 3.95 GPA and AUB's Full Tuition Merit Scholarship, alongside minors in physics and mathematics. Both minors feed my engineering work, from the algebra behind vector search to the statistics in my data projects.</p>
+          <a class="hl-link" href="images/honor_list_spring_2025.jpg" target="_blank" rel="noopener">View a certificate <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="hl reveal d1">
+          <a class="hl-img" href="images/amazon_bootcamp_2025.jpg" target="_blank" rel="noopener"><img src="images/amazon_bootcamp_2025.jpg" alt="Certificate for the Industry Program 4.0 bootcamp with the Amazon Women in Engineering community, May 2025" width="1400" height="788" loading="lazy"></a>
+          <h3>Industry Program 4.0 bootcamp</h3>
+          <p>In May 2025 I completed a three-day bootcamp held with the Amazon Women in Engineering community. On the machine learning track, I built and deployed a shopping recommendation assistant on AWS, from data preparation to deployment.</p>
+          <a class="hl-link" href="images/amazon_bootcamp_2025.jpg" target="_blank" rel="noopener">View the certificate <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="hl reveal d2">
+          <a class="hl-img" href="https://koursekit.com" target="_blank" rel="noopener"><img src="images/koursekit_home.jpg" alt="KourseKit sign-in page" width="1440" height="900" loading="lazy"></a>
+          <h3>KourseKit, used by AUB students</h3>
+          <p>I was Scrum Master of the five-person team behind this student toolkit, and built its reviews, forum and AI moderation. AUB students started using it within hours of launch.</p>
+          <a class="hl-link" href="https://koursekit.com" target="_blank" rel="noopener">Open koursekit.com <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════ REFLECTION ══ -->
+  <section class="section section--alt" id="reflection">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">06 — Reflection</span>
+        <h2 class="sec-title">What Connects It All</h2>
+        <p class="sec-lead">
+          One question runs through much of my work: how do you know an answer can be trusted? Each
+          step taught me part of the reply, and I carried it into the next.
+        </p>
+        <div class="sec-rule"></div>
+      </div>
+
+      <ol class="thread reveal">
+        <li>
+          <span class="thread-when">2025, EECE 490 project</span>
+          <h3>Confidence isn't correctness</h3>
+          <p>We tested how language models handle misinformation, and found they can be very confident in a wrong answer. I learned to measure reliability in several ways instead of trusting one score.</p>
+        </li>
+        <li>
+          <span class="thread-when">Spring 2026, CMPS 262 project</span>
+          <h3>A strong pattern can mislead</h3>
+          <p>GDP looked closely tied to US fertility (r = −0.76). Once we removed the shared time trend, little of the link was left (r = −0.11). I learned to question a result even when it looks good.</p>
+        </li>
+        <li>
+          <span class="thread-when">Summer 2026, Toters</span>
+          <h3>Show where answers come from</h3>
+          <p>The assistant I built cites its sources and shows when they disagree, so employees can check it. A fixed set of test questions told me whether each change really helped.</p>
+        </li>
+        <li>
+          <span class="thread-when">2026 – 2027, Final Year Project</span>
+          <h3>Using it somewhere new</h3>
+          <p>The tour guide brings these lessons to heritage and to Arabic. It cites its source and declines when it has none. I tune the guide, so I never see the 200 questions kept for its final test.</p>
+        </li>
+      </ol>
+
+      <div class="grow-grid">
+        <div class="grow reveal">
+          <h3>Strengths</h3>
+          <ul class="list">
+            <li><strong>Testing before deciding.</strong> I compared five embedding models on the same questions, and the winner wasn't the one we had started with.</li>
+            <li><strong>Learning what a problem needs.</strong> Verilog for a hardware decoder, some Rust at Toters, and document reading for the tour guide.</li>
+            <li><strong>Keeping a team moving.</strong> Publishing the FYP's API early let my teammates start without waiting for my code.</li>
+          </ul>
+        </div>
+        <div class="grow reveal d1">
+          <h3>Challenges</h3>
+          <ul class="list">
+            <li><strong>Committing too early.</strong> Our first FYP topic cost us several weeks. For the second, we tried a small prototype first.</li>
+            <li><strong>Seeing my own blind spots.</strong> Teammates found gaps in designs I thought were finished. Their reviews are now part of how I design.</li>
+            <li><strong>Moving past clean test data.</strong> Our document reader has only been tested on synthetic pages, and it finds fewer facts in Arabic. Real scans come next.</li>
+          </ul>
+        </div>
+        <div class="grow reveal d2">
+          <h3>Where I'm heading</h3>
+          <p>
+            I want to build AI systems that people can check, in industry or in graduate research.
+            I'll take three habits with me: try an idea small, measure before choosing, and listen to the
+            people who will use the result.
+          </p>
+          <p>
+            Advising and tutoring students gave me practice in explaining things clearly. I expect to need
+            that as much as the technical work.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════ EDUCATION ══ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">07 — Education</span>
         <h2 class="sec-title">Academic Background</h2>
         <div class="sec-rule"></div>
       </div>
@@ -585,11 +930,11 @@
 
 
   <!-- ══════════════════════════════════════════════════════ SKILLS ══ -->
-  <section class="section" id="skills">
+  <section class="section section--alt" id="skills">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="sec-index">05 — Skills</span>
-        <h2 class="sec-title">Technical Skills</h2>
+        <span class="sec-index">08 — Skills</span>
+        <h2 class="sec-title">Skills</h2>
         <div class="sec-rule"></div>
       </div>
 
@@ -601,15 +946,21 @@
             <span class="chip">Python</span>
             <span class="chip">Java</span>
             <span class="chip">C++</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Verilog</span>
           </div>
         </div>
 
         <div class="skill-group reveal d1">
-          <h3>Web Development</h3>
+          <h3>Web &amp; Backend</h3>
           <div class="chips">
             <span class="chip">HTML &amp; CSS</span>
             <span class="chip">JavaScript</span>
             <span class="chip">REST APIs</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Flask</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">React</span>
           </div>
         </div>
 
@@ -617,8 +968,33 @@
           <h3>Tools &amp; Platforms</h3>
           <div class="chips">
             <span class="chip">Git &amp; GitHub</span>
-            <span class="chip">SQL</span>
+            <span class="chip">Docker</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">MySQL</span>
             <span class="chip">AWS</span>
+            <span class="chip">Jira</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal d3">
+          <h3>AI &amp; Data</h3>
+          <div class="chips">
+            <span class="chip">Retrieval (RAG)</span>
+            <span class="chip">LLM evaluation</span>
+            <span class="chip">Hugging Face</span>
+            <span class="chip">scikit-learn</span>
+            <span class="chip">pandas</span>
+            <span class="chip">Neo4j</span>
+          </div>
+        </div>
+
+        <div class="skill-group skill-group--wide reveal">
+          <h3>Working With People</h3>
+          <div class="chips">
+            <span class="chip">Scrum Master, KourseKit</span>
+            <span class="chip">Code review, FYP</span>
+            <span class="chip">Student advising, MSFEA</span>
+            <span class="chip">Tutoring, Triple A</span>
           </div>
         </div>
 
@@ -628,10 +1004,10 @@
 
 
   <!-- ═════════════════════════════════════════════════════ CONTACT ══ -->
-  <section class="section section--alt" id="contact">
+  <section class="section" id="contact">
     <div class="container">
       <div class="sec-head reveal">
-        <span class="sec-index">06 — Contact</span>
+        <span class="sec-index">09 — Contact</span>
         <h2 class="sec-title">Get In Touch</h2>
         <div class="sec-rule"></div>
       </div>
@@ -687,7 +1063,7 @@
              submit; without JS the native POST still works. -->
         <form class="form reveal d1" id="contact-form"
               action="https://formspree.io/f/xzdboqow" method="POST">
-          <input type="hidden" name="_subject" value="New message from portfolio" />
+          <input type="hidden" name="_subject" value="New message from FYP portfolio" />
 
           <div class="form-row">
             <div class="field">
@@ -748,13 +1124,12 @@
         <span class="tag">Java 22</span><span class="tag">Spring Boot</span><span class="tag">React 18</span><span class="tag">MySQL</span><span class="tag">OpenAI API</span><span class="tag">Railway</span>
       </div>
 
-      <!-- PHOTO: add images/koursekit_1.png … _3.png, then uncomment this block
       <div class="dlg-figs">
-        <img data-src="images/koursekit_1.png" alt="KourseKit screenshot 1" onerror="this.classList.add('img-failed')">
-        <img data-src="images/koursekit_2.png" alt="KourseKit screenshot 2" onerror="this.classList.add('img-failed')">
-        <img data-src="images/koursekit_3.png" alt="KourseKit screenshot 3" onerror="this.classList.add('img-failed')">
+        <figure>
+          <a href="images/koursekit_home.jpg" target="_blank" rel="noopener"><img data-src="images/koursekit_home.jpg" alt="KourseKit, live at koursekit.com" width="1440" height="900"></a>
+          <figcaption>KourseKit, live at koursekit.com</figcaption>
+        </figure>
       </div>
-      -->
 
       <div class="dlg-sec">
         <h4>Overview</h4>
@@ -798,7 +1173,8 @@
       </div>
 
       <div class="dlg-actions">
-        <span class="btn btn--quiet">Private repository</span>
+        <a href="https://koursekit.com" target="_blank" rel="noopener" class="btn btn--primary">Open the live site</a>
+        <span class="btn btn--quiet">AUB email needed to sign in</span>
       </div>
     </div>
   </div>
@@ -820,13 +1196,6 @@
         <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">Android</span>
       </div>
 
-      <!-- PHOTO: add images/exchange_rate_1.png … _3.png, then uncomment this block
-      <div class="dlg-figs">
-        <img data-src="images/exchange_rate_1.png" alt="Exchange Rate screenshot 1" onerror="this.classList.add('img-failed')">
-        <img data-src="images/exchange_rate_2.png" alt="Exchange Rate screenshot 2" onerror="this.classList.add('img-failed')">
-        <img data-src="images/exchange_rate_3.png" alt="Exchange Rate screenshot 3" onerror="this.classList.add('img-failed')">
-      </div>
-      -->
 
       <div class="dlg-sec">
         <h4>Overview</h4>
@@ -880,7 +1249,7 @@
       </div>
 
       <div class="dlg-actions">
-        <a href="https://github.com/Amr-El-Masri" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+        <a href="https://github.com/Amr-El-Masri/Exchange-Rate-Software" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
       </div>
     </div>
   </div>
@@ -1008,12 +1377,6 @@
         <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">pandas</span><span class="tag">Financial Engineering</span>
       </div>
 
-      <!-- PHOTO: add images/alphalablite_1.png and _2.png, then uncomment this block
-      <div class="dlg-figs">
-        <img data-src="images/alphalablite_1.png" alt="AlphaLabLite screenshot 1" onerror="this.classList.add('img-failed')">
-        <img data-src="images/alphalablite_2.png" alt="AlphaLabLite screenshot 2" onerror="this.classList.add('img-failed')">
-      </div>
-      -->
 
       <div class="dlg-sec">
         <h4>Overview</h4>
@@ -1077,7 +1440,7 @@ portfolio = PortfolioSimulation{10000}{entry, exit, prices}</pre>
       </div>
 
       <div class="dlg-actions">
-        <span class="btn btn--quiet">Private repository</span>
+        <a href="https://github.com/Amr-El-Masri/AlphaLabLite" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
       </div>
     </div>
   </div>
@@ -1099,13 +1462,24 @@ portfolio = PortfolioSimulation{10000}{entry, exit, prices}</pre>
         <span class="tag">Python</span><span class="tag">Data Science</span><span class="tag">scikit-learn</span><span class="tag">statsmodels</span><span class="tag">Jupyter</span>
       </div>
 
-      <!-- PHOTO: add images/fertility_1.png … _3.png, then uncomment this block
       <div class="dlg-figs">
-        <img data-src="images/fertility_1.png" alt="Fertility analysis chart 1" onerror="this.classList.add('img-failed')">
-        <img data-src="images/fertility_2.png" alt="Fertility analysis chart 2" onerror="this.classList.add('img-failed')">
-        <img data-src="images/fertility_3.png" alt="Fertility analysis chart 3" onerror="this.classList.add('img-failed')">
+        <figure>
+          <a href="images/fertility_detrending.jpg" target="_blank" rel="noopener"><img data-src="images/fertility_detrending.jpg" alt="GDP and fertility, before and after removing the time trend" width="1284" height="512"></a>
+          <figcaption>GDP and fertility, before and after removing the time trend</figcaption>
+        </figure>
+        <figure>
+          <a href="images/fertility_actual_vs_predicted.jpg" target="_blank" rel="noopener"><img data-src="images/fertility_actual_vs_predicted.jpg" alt="Actual and predicted fertility, with policy uncertainty" width="1384" height="684"></a>
+          <figcaption>Actual and predicted fertility, with policy uncertainty</figcaption>
+        </figure>
+        <figure>
+          <a href="images/fertility_coefficients.jpg" target="_blank" rel="noopener"><img data-src="images/fertility_coefficients.jpg" alt="Effect of each factor, with 95% confidence intervals" width="884" height="384"></a>
+          <figcaption>Effect of each factor, with 95% confidence intervals</figcaption>
+        </figure>
+        <figure>
+          <a href="images/fertility_model_comparison.jpg" target="_blank" rel="noopener"><img data-src="images/fertility_model_comparison.jpg" alt="Prediction error of the four models and the baseline" width="884" height="484"></a>
+          <figcaption>Prediction error of the four models and the baseline</figcaption>
+        </figure>
       </div>
-      -->
 
       <div class="dlg-sec">
         <h4>Overview</h4>
@@ -1145,9 +1519,6 @@ portfolio = PortfolioSimulation{10000}{entry, exit, prices}</pre>
         </ul>
       </div>
 
-      <div class="dlg-actions">
-        <a href="https://github.com/Amr-El-Masri" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
-      </div>
     </div>
   </div>
 </div>
@@ -1367,7 +1738,7 @@ portfolio = PortfolioSimulation{10000}{entry, exit, prices}</pre>
       </div>
 
       <div class="dlg-actions">
-        <a href="https://github.com/Amr-El-Masri/my-website" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+        <a href="https://github.com/Amr-El-Masri/personal-portfolio-for-fyp" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
       </div>
     </div>
   </div>
