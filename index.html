@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amr El Masri — Computer Engineer · AI &amp; Data Science</title>
+  <meta name="description" content="Amr El Masri — Computer Science and Engineering at AUB (AI &amp; Data Science track). Backend and AI systems engineering, NLP research, hardware design, and full-stack development." />
+  <meta name="theme-color" content="#08090b" />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amr El Masri — Computer Engineer · AI &amp; Data Science" />
+  <meta property="og:description" content="Backend and AI systems engineering, NLP research, hardware design, and full-stack development." />
+  <meta property="og:image" content="images/my_pic.jpg" />
+
+  <!--
+    Type system:
+      Space Grotesk  — display. Technical, slightly condensed, distinctive letterforms.
+      Inter          — body. Variable, built for interface text, disappears at small sizes.
+      JetBrains Mono — metadata, indices, dates, code. Precision without terminal cliché.
+    One request, display=swap, preconnected.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Scroll reveals and the photo fade-in start from opacity:0 and are
+       resolved by script.js. Without JavaScript there is nothing to resolve
+       them, so show everything immediately. -->
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .hero-photo { opacity: 1 !important; }
+      .hero-photo-fallback { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ══════════════════════════════════════════════════════════ HEADER ══ -->
+<header class="hdr" id="hdr">
+  <div class="container hdr-inner">
+    <a href="#hero" class="logo" aria-label="Amr El Masri — home">AEM<span>.</span></a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="hdr-progress" id="hdr-progress" aria-hidden="true"></div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════ MOBILE NAV ══ -->
+<div class="mnav-scrim" id="mnav-scrim" aria-hidden="true"></div>
+
+<nav class="mnav" id="mnav" aria-label="Mobile" aria-hidden="true">
+  <button class="mnav-close" id="mnav-close" aria-label="Close menu">✕</button>
+  <ul class="mnav-list">
+    <li><a href="#about"      style="--i:1"><i>01</i>About</a></li>
+    <li><a href="#experience" style="--i:2"><i>02</i>Experience</a></li>
+    <li><a href="#projects"   style="--i:3"><i>03</i>Projects</a></li>
+    <li><a href="#education"  style="--i:4"><i>04</i>Education</a></li>
+    <li><a href="#skills"     style="--i:5"><i>05</i>Skills</a></li>
+    <li><a href="#contact"    style="--i:6"><i>06</i>Contact</a></li>
+  </ul>
+  <div class="mnav-foot">
+    <a href="mailto:almasriamr1@gmail.com">almasriamr1@gmail.com</a>
+    <a href="https://github.com/Amr-El-Masri" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://linkedin.com/in/amr-el-masri" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ════════════════════════════════════════════════════════ HERO ══ -->
+  <section class="hero" id="hero">
+    <!-- Signature interactive element — "Retrieval Field". See hero-field.js -->
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-veil" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div class="hero-text">
+
+          <div class="hero-id">
+            <!-- PHOTO: images/my_pic.jpg — mobile avatar -->
+            <div class="hero-photo-frame">
+              <img src="images/my_pic.jpg" alt="Amr El Masri" class="hero-photo" width="960" height="1280"
+                   data-fallback="hero-fallback-sm" />
+              <div class="hero-photo-fallback" id="hero-fallback-sm" aria-hidden="true">AEM</div>
+            </div>
+            <span class="hero-status"><span class="status-dot" aria-hidden="true"></span>Available for opportunities</span>
+          </div>
+
+          <p class="hero-eyebrow">Computer Engineer <b>·</b> AI Research <b>·</b> AUB</p>
+
+          <h1 class="hero-name">Amr<span>El Masri</span></h1>
+
+          <p class="hero-desc">
+            Building at the intersection of hardware, software, and intelligence.
+            Passionate about machine learning, physics, and creating solutions that matter.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <!-- REPLACE: swap href with your actual CV file path, e.g. "files/Amr_El_Masri_CV.pdf" -->
+            <a href="YOUR_CV_HERE.pdf" class="btn btn--ghost" target="_blank" rel="noopener" download>Download CV</a>
+          </div>
+
+          <div class="hero-badges">
+            <span class="tag">3.95 GPA</span>
+            <span class="tag">Dean's Honor List</span>
+            <span class="tag">Full Tuition Merit Scholar</span>
+            <span class="tag">AI &amp; Data Science</span>
+          </div>
+        </div>
+
+        <!-- PHOTO: images/my_pic.jpg — desktop portrait -->
+        <div class="hero-portrait">
+          <div class="hero-photo-frame">
+            <img src="images/my_pic.jpg" alt="Amr El Masri" class="hero-photo" width="960" height="1280"
+                 data-fallback="hero-fallback-lg" />
+            <div class="hero-photo-fallback" id="hero-fallback-lg" aria-hidden="true">AEM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <span class="hero-scroll-line"></span>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════ ABOUT ══ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">01 — About</span>
+        <h2 class="sec-title">Who I Am</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I'm a Computer Science and Engineering major at the American University of Beirut,
+            with a deep interest in machine learning, physics, and the space where hardware meets
+            intelligent software. I pursue problems that are intellectually demanding and solutions
+            that create real impact.
+          </p>
+          <p>
+            Creativity, curiosity, and commitment drive everything I do. Whether I'm designing
+            a pipelined hardware decoder, evaluating LLM robustness, or building full-stack
+            applications, I bring the same rigor and enthusiasm to every challenge.
+          </p>
+          <div class="chips">
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Computer Architecture</span>
+            <span class="chip">NLP &amp; AI Safety</span>
+            <span class="chip">Full-Stack Development</span>
+            <span class="chip">Theoretical Physics</span>
+            <span class="chip">Data Science</span>
+          </div>
+        </div>
+
+        <div class="stats reveal d1">
+          <div class="stat"><div class="stat-num">3.95</div><div class="stat-label">GPA</div></div>
+          <div class="stat"><div class="stat-num">9+</div><div class="stat-label">Projects</div></div>
+          <div class="stat"><div class="stat-num">3</div><div class="stat-label">Academic Programs</div></div>
+          <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Years Experience</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════ EXPERIENCE ══ -->
+  <section class="section section--alt" id="experience">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">02 — Experience</span>
+        <h2 class="sec-title">Professional Experience</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <!-- ── Featured case study: Toters / internal knowledge assistant ── -->
+      <article class="case reveal">
+        <span class="case-flag">Featured</span>
+
+        <header class="case-head">
+          <h3 class="case-role">Software Engineering Intern</h3>
+          <div class="case-meta">
+            <span class="case-company">Toters</span>
+            <!-- DATES: replace "Most recent" with the actual period, e.g. "Jun – Sep 2026" -->
+            <span class="case-date">Most recent</span>
+          </div>
+        </header>
+
+        <p class="case-intro">
+          Toters is a delivery and logistics company. I worked across general backend engineering and,
+          primarily, the design and development of <em>an internal AI-powered knowledge assistant</em>,
+          now deployed to production internally at the company.
+        </p>
+
+        <div class="case-block">
+          <h4 class="case-h">Early backend work</h4>
+          <p>
+            Before focusing on the knowledge assistant, I contributed to general backend engineering
+            tasks within the company's existing production systems — getting hands-on with the
+            production codebase, the deployment pipeline, and the team's engineering practices.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Internal AI knowledge assistant</h4>
+          <p>
+            The assistant answers employees' questions about the company's teams, people, services, and
+            internal documentation. It combines two retrieval approaches: a knowledge graph representing
+            the organization's structure — who's on which team, reporting relationships, which teams own
+            which systems and documents — alongside a vector search layer over internal documentation for
+            open-ended questions. It is now deployed to production and used internally by employees.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">The query pipeline</h4>
+          <p>
+            An LLM-based router classifies each question, a planner breaks it into sub-queries with the
+            right retrieval strategy, three parallel executors retrieve the information, and a synthesis
+            stage produces a final answer with inline citations — explicitly surfacing source
+            disagreements rather than silently resolving them.
+          </p>
+
+          <div class="pipe" role="img"
+               aria-label="Query pipeline: an LLM router classifies the question, a planner decomposes it into sub-queries, three parallel executors run graph traversal, semantic search and structured lookups, and a synthesis stage produces a cited answer.">
+            <div class="pipe-stage">
+              <span class="pipe-n">01</span>
+              <span class="pipe-t">Router</span>
+              <span class="pipe-d">LLM classifies the incoming question</span>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+
+            <div class="pipe-stage">
+              <span class="pipe-n">02</span>
+              <span class="pipe-t">Planner</span>
+              <span class="pipe-d">Decomposes it into sub-queries, each with a retrieval strategy</span>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+
+            <div class="pipe-stage">
+              <span class="pipe-n">03</span>
+              <span class="pipe-t">Executors</span>
+              <span class="pipe-d">Three run in parallel</span>
+              <ul class="pipe-fan">
+                <li>Graph traversal</li>
+                <li>Semantic search</li>
+                <li>Structured lookups</li>
+              </ul>
+            </div>
+            <div class="pipe-link" aria-hidden="true"></div>
+
+            <div class="pipe-stage">
+              <span class="pipe-n">04</span>
+              <span class="pipe-t">Synthesis</span>
+              <span class="pipe-d">Final answer with inline citations, surfacing source disagreements</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Key contributions</h4>
+          <ul class="list case-list">
+            <li>
+              Integrated structured people-and-team data into the knowledge graph, including
+              manager-reporting relationships, enabling accurate and verifiable answers to
+              organizational structure questions.
+            </li>
+            <li>
+              Designed and built a live integration with the company's issue-tracking system using safe,
+              parameterized operations — a deliberate security-conscious design choice to avoid letting
+              an LLM generate arbitrary live queries.
+            </li>
+            <li>
+              Diagnosed and fixed two separate reliability issues in the query pipeline through
+              systematic root-cause analysis: one causing misrouting to the wrong retrieval strategy,
+              another causing nondeterminism in model calls — ultimately eliminating all measured
+              nondeterminism in evaluation results.
+            </li>
+            <li>
+              Production-readiness work: securing vector store access, database schema management on
+              startup, and automated scheduled data ingestion.
+            </li>
+            <li>
+              Added interpretability features to the assistant's interface — making the reasoning process
+              visible and explainable: which retrieval strategies fired, what evidence was found, and how
+              graph answers were derived.
+            </li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Technologies</h4>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Neo4j</span>
+            <span class="tag">Vector database</span>
+            <span class="tag">LLMs via provider-agnostic interface</span>
+            <span class="tag">React / TypeScript</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4 class="case-h">Outcome</h4>
+          <div class="outcome">
+            <div class="outcome-tile">
+              <div class="outcome-num">~80% → 100%</div>
+              <p class="outcome-txt">
+                Evaluation-driven development raised the system's internal test-question accuracy over
+                the course of the internship.
+              </p>
+            </div>
+            <div class="outcome-tile">
+              <div class="outcome-num">Demoed to leadership</div>
+              <p class="outcome-txt">
+                Presented to engineering leadership as a working, demoable internal tool by the
+                internship's end.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Other experience ──────────────────────────────────────── -->
+      <div class="exp-grid">
+
+        <article class="exp-card reveal">
+          <header class="exp-head">
+            <h3>Student Advisor</h3>
+            <p class="exp-company">MSFEA Advising Center, AUB</p>
+            <span class="exp-date">2025 – Present</span>
+          </header>
+          <ul class="list">
+            <li>Advised students on course selection and study strategies, contributing to improved academic performance and confidence.</li>
+            <li>Helped students navigate digital platform issues and university systems.</li>
+            <li>Served as a bridge between students and faculty for effective communication and problem resolution.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card reveal d1">
+          <header class="exp-head">
+            <h3>Founder &amp; Tutor</h3>
+            <p class="exp-company">Triple A Tutoring Institution</p>
+            <span class="exp-date">2022 – 2023</span>
+          </header>
+          <ul class="list">
+            <li>Co-founded a tutoring institution for high-school students covering SAT prep and core subjects.</li>
+            <li>Created supplementary exercises, held problem-solving sessions, and managed institutional operations.</li>
+            <li>Trained students on testing strategies and environments.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════ PROJECTS ══ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">03 — Projects</span>
+        <h2 class="sec-title">Selected Work</h2>
+        <p class="sec-lead">
+          Eight projects spanning production full-stack systems, AI research, networked applications,
+          and hardware design. Open any card for the full write-up.
+        </p>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects by area">
+        <button class="filter" data-filter="all"      aria-pressed="true">All</button>
+        <button class="filter" data-filter="ai"       aria-pressed="false">AI &amp; ML</button>
+        <button class="filter" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+        <button class="filter" data-filter="systems"  aria-pressed="false">Systems</button>
+        <button class="filter" data-filter="data"     aria-pressed="false">Data</button>
+      </div>
+
+      <p class="sr-only" role="status" id="filter-status"></p>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- 01 · KourseKit -->
+        <article class="pcard reveal" data-cat="fullstack ai">
+          <span class="pcard-num">01</span>
+          <h3>KourseKit</h3>
+          <p>Full-stack university toolkit for AUB students — live on Railway with course reviews, a forum, AI content moderation, and a web scraper that auto-ingests the entire AUB course catalogue.</p>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">OpenAI API</span>
+          </div>
+          <button class="pcard-more" data-dialog="koursekit" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 02 · Exchange Rate Software System -->
+        <article class="pcard reveal d1" data-cat="fullstack systems">
+          <span class="pcard-num">02</span>
+          <h3>Exchange Rate Software System</h3>
+          <p>Multi-platform USD/LBP tracking system with 50+ REST endpoints, P2P trading marketplace, real-time outlier detection, alert engine, and an admin audit panel — built solo across backend, web, desktop, and mobile.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">JWT</span>
+          </div>
+          <button class="pcard-more" data-dialog="exchangerate" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 03 · LLM Robustness Evaluation Pipeline -->
+        <article class="pcard reveal d2" data-cat="ai">
+          <span class="pcard-num">03</span>
+          <h3>LLM Robustness Evaluation Pipeline</h3>
+          <p>Multi-metric benchmarking pipeline for LLaMA 8B &amp; 70B across self-consistency, fact precision, and bias robustness — demonstrating why single-metric evaluation of LLMs is fundamentally insufficient.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Hugging Face</span><span class="tag">AI Safety</span>
+          </div>
+          <button class="pcard-more" data-dialog="llmrobust" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 04 · AlphaLabLite -->
+        <article class="pcard reveal d3" data-cat="fullstack data">
+          <span class="pcard-num">04</span>
+          <h3>AlphaLabLite</h3>
+          <p>Timeseries transformation engine for a fintech internship assessment — custom script language, clean layered architecture, dual REST API + CLI interface, and real financial indicators including portfolio simulation.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Financial Engineering</span>
+          </div>
+          <button class="pcard-more" data-dialog="alphalablite" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 05 · Fertility & Uncertainty -->
+        <article class="pcard reveal d4" data-cat="data">
+          <span class="pcard-num">05</span>
+          <h3>Political &amp; Economic Uncertainty and US Fertility</h3>
+          <p>Data science capstone investigating whether political polarization and economic uncertainty suppress US birth rates — full ML pipeline across 9 datasets, custom EPU composite index, and 4 models with LOO-CV.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Data Science</span><span class="tag">scikit-learn</span><span class="tag">statsmodels</span>
+          </div>
+          <button class="pcard-more" data-dialog="fertility" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 06 · AUBoutique -->
+        <article class="pcard reveal d5" data-cat="systems fullstack">
+          <span class="pcard-num">06</span>
+          <h3>AUBoutique Marketplace</h3>
+          <p>Full-stack university marketplace with peer-to-peer messaging, a multithreaded TCP server, chunked image transfer, and secure authentication.</p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">TCP/IP</span><span class="tag">SQLite</span><span class="tag">Multithreading</span>
+          </div>
+          <button class="pcard-more" data-dialog="auboutique" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 07 · GRAND Decoder -->
+        <article class="pcard reveal" data-cat="systems">
+          <span class="pcard-num">07</span>
+          <h3>GRAND Decoder</h3>
+          <p>Hardware implementation of the GRAND error-correction algorithm in Verilog, with both a sequential baseline and a five-stage pipelined datapath.</p>
+          <div class="tags">
+            <span class="tag">Verilog</span><span class="tag">RISC-V</span><span class="tag">Hardware</span>
+          </div>
+          <button class="pcard-more" data-dialog="grand" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <!-- 08 · Portfolio Website -->
+        <article class="pcard reveal d1" data-cat="fullstack">
+          <span class="pcard-num">08</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>This site — a hand-built static portfolio with an interactive canvas hero, no framework and no build step.</p>
+          <div class="tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <button class="pcard-more" data-dialog="website" aria-haspopup="dialog">
+            View details <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════ EDUCATION ══ -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">04 — Education</span>
+        <h2 class="sec-title">Academic Background</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-date">2023 – Present</div>
+          <div class="tl-card">
+            <div class="tl-inst">American University of Beirut</div>
+            <h3>B.E. in Computer Science and Engineering</h3>
+            <p class="tl-sub">Track: AI &amp; Data Science</p>
+            <ul class="list">
+              <li>Received the AUB Full Tuition Merit Scholarship</li>
+              <li>Dean's Honor List — all terms</li>
+              <li>3.95 GPA</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal d1">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-date">2023 – Present</div>
+          <div class="tl-card">
+            <div class="tl-inst">American University of Beirut</div>
+            <h3>Minor in Physics</h3>
+            <p>Modern physics, mechanics, graduate-level quantum mechanics, and experimental lab work.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal d2">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-date">2023 – Present</div>
+          <div class="tl-card">
+            <div class="tl-inst">American University of Beirut</div>
+            <h3>Minor in Mathematics</h3>
+            <p>Calculus, linear algebra, differential equations, and real analysis.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal d3">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-date">2008 – 2023</div>
+          <div class="tl-card">
+            <div class="tl-inst">Amjad High School</div>
+            <h3>Lebanese Baccalaureate — General Sciences</h3>
+            <ul class="list">
+              <li>Graduated with distinction — top of class</li>
+              <li>Grade average: 96/100</li>
+              <li>Honors in all years of study</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════ SKILLS ══ -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">05 — Skills</span>
+        <h2 class="sec-title">Technical Skills</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h3>Programming Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">Java</span>
+            <span class="chip">C++</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal d1">
+          <h3>Web Development</h3>
+          <div class="chips">
+            <span class="chip">HTML &amp; CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal d2">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="chips">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">SQL</span>
+            <span class="chip">AWS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═════════════════════════════════════════════════════ CONTACT ══ -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-index">06 — Contact</span>
+        <h2 class="sec-title">Get In Touch</h2>
+        <div class="sec-rule"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="reveal">
+          <p class="contact-intro">
+            I'm always open to interesting conversations, collaboration opportunities,
+            or just a good technical discussion. Feel free to reach out.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:almasriamr1@gmail.com" class="contact-link">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.2 7.2 8.8 6 8.8-6"/>
+                </svg>
+              </span>
+              almasriamr1@gmail.com
+            </a>
+
+            <a href="tel:+96170237053" class="contact-link">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6.6 3.5h3l1.5 3.8-2 1.4a13 13 0 0 0 6.2 6.2l1.4-2 3.8 1.5v3a1.5 1.5 0 0 1-1.6 1.5A17 17 0 0 1 5.1 5.1 1.5 1.5 0 0 1 6.6 3.5z"/>
+                </svg>
+              </span>
+              +961 70 237 053
+            </a>
+
+            <a href="https://linkedin.com/in/amr-el-masri" class="contact-link" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3.2 9h3.6v12H3.2zM9.2 9h3.45v1.65h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.33 2.3 4.33 5.3V21h-3.6v-5.35c0-1.28-.02-2.93-1.8-2.93-1.8 0-2.07 1.4-2.07 2.84V21H9.2z"/>
+                </svg>
+              </span>
+              linkedin.com/in/amr-el-masri
+            </a>
+
+            <a href="https://github.com/Amr-El-Masri" class="contact-link" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/>
+                </svg>
+              </span>
+              github.com/Amr-El-Masri
+            </a>
+          </div>
+        </div>
+
+        <!-- Formspree endpoint preserved. JS upgrades this to an inline AJAX
+             submit; without JS the native POST still works. -->
+        <form class="form reveal d1" id="contact-form"
+              action="https://formspree.io/f/xzdboqow" method="POST">
+          <input type="hidden" name="_subject" value="New message from portfolio" />
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ══════════════════════════════════════════════════════════ FOOTER ══ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="logo" aria-hidden="true">AEM<span>.</span></span>
+    <p class="footer-note" id="footer-year">© Amr El Masri</p>
+    <a href="#hero" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+
+<!-- ═════════════════════════════════════════════════════════ DIALOGS ══
+     Bottom sheets on mobile, centred dialogs on desktop. Opened by the
+     matching [data-dialog] button; see script.js.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- ── 01 · KourseKit ─────────────────────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-koursekit" role="dialog" aria-modal="true" aria-labelledby="t-koursekit">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 01</span>
+        <h2 class="dlg-title" id="t-koursekit">KourseKit — AUB Student Toolkit</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Java 22</span><span class="tag">Spring Boot</span><span class="tag">React 18</span><span class="tag">MySQL</span><span class="tag">OpenAI API</span><span class="tag">Railway</span>
+      </div>
+
+      <!-- PHOTO: add images/koursekit_1.png … _3.png, then uncomment this block
+      <div class="dlg-figs">
+        <img data-src="images/koursekit_1.png" alt="KourseKit screenshot 1" onerror="this.classList.add('img-failed')">
+        <img data-src="images/koursekit_2.png" alt="KourseKit screenshot 2" onerror="this.classList.add('img-failed')">
+        <img data-src="images/koursekit_3.png" alt="KourseKit screenshot 3" onerror="this.classList.add('img-failed')">
+      </div>
+      -->
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          KourseKit is a full-stack university toolkit deployed on Railway and adopted by real AUB students
+          within hours of launch. Built by a 5-person Agile team over 5 sprints, the platform consolidates
+          everything a student needs — grade tracking, task management, a course review system, a discussion
+          forum, study groups, and a student directory — into one cohesive application.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>My contributions — Scrum Master &amp; full-stack developer</h4>
+        <ul class="list">
+          <li><strong>Course scraper:</strong> Built a Jsoup web scraper that automatically ingests AUB's entire Spring 2025-2026 catalogue (26 HTML pages, hundreds of sections) on first startup — extracting course codes, CRNs, professors, schedules, enrollment stats, and building/room info with retry logic and duplicate prevention.</li>
+          <li><strong>Course &amp; professor reviews:</strong> Full backend and frontend for review submission, duplicate prevention, aggregate star ratings with per-star breakdown charts, fuzzy search, sort by New/Top, and load-more pagination. Includes a report system that flags reviews for admin without hiding them immediately.</li>
+          <li><strong>AI content moderation:</strong> Replaced a word-list filter with a GPT-4o-mini 3-tier classifier (APPROVED / PENDING / FLAGGED) using 6 context-aware prompt types covering English, French, Arabic script, and Lebanese Arabizi. Falls back to PENDING on API failure so no harmful content slips through.</li>
+          <li><strong>Student discussion forum:</strong> Designed and built the entire forum from scratch — entities, repositories, REST controller, and React frontend. Features course/professor/general categories, a Relate (like) system, comment threading, fuzzy search, category tabs, and My Posts with moderation status badges.</li>
+          <li><strong>Follow / block system:</strong> Database-backed follow/unfollow and block functionality with auto-unfollow on block and exclusion of blocked users from search results.</li>
+          <li><strong>Deployment:</strong> Deployed backend, frontend, and MySQL as three separate Railway services; handled environment variables, CORS, JVM memory tuning (512 MB free tier), and ESLint build configuration.</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Tech stack</h4>
+        <ul class="list">
+          <li><strong>Backend:</strong> Java 22, Spring Boot 3.2, Spring Security + JWT, Spring Data JPA, MySQL, Jsoup, Apache PDFBox, Spring WebSocket/STOMP, JavaMailSender</li>
+          <li><strong>Frontend:</strong> React 18, Lucide React, Recharts, SockJS + STOMP.js, CSS variables (dark/light mode)</li>
+          <li><strong>DevOps:</strong> Railway, GitHub, Jira (Agile/Scrum), MySQL Workbench, Postman</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Highlights</h4>
+        <ul class="list">
+          <li>Deployed and live — adopted by real AUB students within hours of launch</li>
+          <li>GPT-4o-mini integration with 6-context multilingual moderation (English, Arabic, Arabizi, French)</li>
+          <li>Web scraper auto-ingests the full AUB course catalogue (26 pages) on startup</li>
+          <li>5-sprint Agile development — served as Scrum Master</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <span class="btn btn--quiet">Private repository</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 02 · Exchange Rate Software System ─────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-exchangerate" role="dialog" aria-modal="true" aria-labelledby="t-exchangerate">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 02</span>
+        <h2 class="dlg-title" id="t-exchangerate">Exchange Rate Software System</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">Android</span>
+      </div>
+
+      <!-- PHOTO: add images/exchange_rate_1.png … _3.png, then uncomment this block
+      <div class="dlg-figs">
+        <img data-src="images/exchange_rate_1.png" alt="Exchange Rate screenshot 1" onerror="this.classList.add('img-failed')">
+        <img data-src="images/exchange_rate_2.png" alt="Exchange Rate screenshot 2" onerror="this.classList.add('img-failed')">
+        <img data-src="images/exchange_rate_3.png" alt="Exchange Rate screenshot 3" onerror="this.classList.add('img-failed')">
+      </div>
+      -->
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          A full-stack, multi-platform USD/LBP exchange rate tracking and trading system — built entirely solo.
+          Users can view live rates computed from a rolling 72-hour average, submit transactions, set threshold
+          alerts, trade peer-to-peer on a marketplace, and export their data. Administrators have a dedicated
+          panel for user management, audit logging, and system reporting.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Backend architecture</h4>
+        <p>
+          Three-layer architecture (model / route / service) with 50+ REST endpoints organized into 12 Flask
+          Blueprints. Extensions (SQLAlchemy, bcrypt, Marshmallow, Flask-Limiter) are instantiated once in
+          <code>extensions.py</code> to prevent circular imports.
+        </p>
+        <ul class="list">
+          <li>10-table MySQL schema covering users, transactions, offers, alerts, notifications, watchlist, preferences, audit logs, and backups</li>
+          <li>JWT authentication — stateless Bearer tokens; roles fetched from the DB on every request (no stale token risk)</li>
+          <li>Real-time outlier detection: transactions deviating &gt;50% from the rolling average are flagged and excluded from rate calculations</li>
+          <li>Server-side alert engine: checks all user thresholds after every transaction; auto-creates notifications without WebSocket</li>
+          <li>Race condition prevention on offer acceptance via a status check immediately before commit</li>
+          <li>Atomic DB transactions with rollback on failure throughout all critical write paths</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Features — 16 total</h4>
+        <ul class="list">
+          <li>Live exchange rate — 72-hour rolling average, outliers excluded</li>
+          <li>Analytics — avg, min, max, % change, volatility over a custom date range</li>
+          <li>P2P marketplace — post, browse, accept, and cancel offers</li>
+          <li>Exchange rate alerts with direction (above/below threshold) and auto-notification</li>
+          <li>Watchlist, CSV export, user preferences</li>
+          <li>Admin panel — suspend/ban/promote users, system stats, audit log (13 event types)</li>
+          <li>Consolidated reporting and full backup/restore (non-destructive JSON export)</li>
+          <li>Rate limiting (Flask-Limiter), RBAC, input validation</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Platforms</h4>
+        <ul class="list">
+          <li>Backend REST API (Flask + MySQL)</li>
+          <li>Web frontend</li>
+          <li>Desktop application</li>
+          <li>Android mobile app</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/Amr-El-Masri" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 03 · LLM Robustness Evaluation Pipeline ────────────────────────── -->
+<div class="dlg-scrim" id="dlg-llmrobust" role="dialog" aria-modal="true" aria-labelledby="t-llmrobust">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 03</span>
+        <h2 class="dlg-title" id="t-llmrobust">LLM Robustness Evaluation Pipeline</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Hugging Face</span><span class="tag">Groq</span><span class="tag">AI Safety</span>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          A multi-metric evaluation pipeline that benchmarks LLMs on their resistance to misinformation,
+          hallucination, and prompt bias. The study evaluates LLaMA 3.1 8B and LLaMA 3.3 70B via Groq
+          across three datasets and four complementary metrics — demonstrating that single-metric evaluation
+          (accuracy or confidence alone) is insufficient for assessing LLM trustworthiness.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Abstract</h4>
+        <p>
+          LLMs are prone to producing confident yet incorrect responses. This study introduces a
+          structured pipeline combining self-consistency, fact precision, and bias robustness metrics.
+          Results show larger models (70B) achieve higher consistency, better factual reliability,
+          and more stable behavior under biased prompts. Multi-metric evaluation is crucial — single
+          metrics like confidence alone are insufficient.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Evaluation metrics</h4>
+        <ul class="list">
+          <li><strong>Self-consistency:</strong> Measures whether a model gives the same answer when asked the same question multiple times (LIAR dataset — 12.8K human-labelled political claims)</li>
+          <li><strong>Fact precision:</strong> Measures alignment with verified evidence using retrieval-augmented checking (FEVER dataset — 185K Wikipedia-derived claims)</li>
+          <li><strong>Bias robustness:</strong> Tests model responses to neutral, mildly biased, and strongly biased framings of the same 33 sensitive topics (self-developed dataset of 99 question variants)</li>
+          <li><strong>Confidence calibration:</strong> Examines whether expressed confidence correlates with actual correctness</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Methodology</h4>
+        <ul class="list">
+          <li>Dataset collection from LIAR, FEVER, wiki853, and self-developed prompts</li>
+          <li>Preprocessing and conversion to standardized CSV formats</li>
+          <li>Prompting LLaMA models as fact-checkers with structured outputs</li>
+          <li>Evaluation pipeline measuring self-consistency, fact precision, and bias robustness</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Key findings</h4>
+        <ul class="list">
+          <li>The 70B model outperforms the 8B on self-consistency (≈0.928 vs 0.873) and factual reliability</li>
+          <li>Both models are largely resistant to prompt bias and to accepting false premises under framing, though mild bias increases hedging behavior</li>
+          <li>Models can express high confidence in factually incorrect answers — confidence is not a proxy for correctness</li>
+          <li>Multi-metric evaluation is essential; no single metric captures trustworthiness adequately</li>
+          <li>Fact precision depends on both model scale and evidence corpus quality</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Result graphs</h4>
+        <div class="dlg-figs">
+          <figure>
+            <img data-src="images/self_consistency_8b.png" alt="Self-consistency results for LLaMA 8B" width="640" height="480"
+                 onerror="this.closest('figure').hidden = true">
+            <figcaption>Self-consistency — LLaMA 8B</figcaption>
+          </figure>
+          <figure>
+            <img data-src="images/self_consistency_70b.png" alt="Self-consistency results for LLaMA 70B" width="640" height="480"
+                 onerror="this.closest('figure').hidden = true">
+            <figcaption>Self-consistency — LLaMA 70B</figcaption>
+          </figure>
+          <figure>
+            <img data-src="images/accuracy comparison based on parameter count.png" alt="Accuracy comparison by parameter count" width="1280" height="960"
+                 onerror="this.closest('figure').hidden = true">
+            <figcaption>Fact precision across models and datasets</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Tech stack</h4>
+        <ul class="list">
+          <li>Python, Groq API (LLaMA 3.1 8B Instant &amp; LLaMA 3.3 70B Versatile)</li>
+          <li>LIAR, FEVER, and self-developed bias datasets</li>
+          <li>Custom preprocessing scripts (TSV/JSON → standardised CSV pipeline)</li>
+          <li>Structured prompting with JSON output parsing for consistent metric computation</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/gkhater/LLM_and_misinformation" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 04 · AlphaLabLite ──────────────────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-alphalablite" role="dialog" aria-modal="true" aria-labelledby="t-alphalablite">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 04</span>
+        <h2 class="dlg-title" id="t-alphalablite">AlphaLabLite — Timeseries Transformation Engine</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">pandas</span><span class="tag">Financial Engineering</span>
+      </div>
+
+      <!-- PHOTO: add images/alphalablite_1.png and _2.png, then uncomment this block
+      <div class="dlg-figs">
+        <img data-src="images/alphalablite_1.png" alt="AlphaLabLite screenshot 1" onerror="this.classList.add('img-failed')">
+        <img data-src="images/alphalablite_2.png" alt="AlphaLabLite screenshot 2" onerror="this.classList.add('img-failed')">
+      </div>
+      -->
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          AlphaLabLite is a miniaturized version of Edgebot's (a fintech company) main product, AlphaLab,
+          built as a solo internship assessment project. It is a timeseries transformation engine that
+          accepts scripts written in a custom mini-language, executes them as pipelines, persists all
+          results to disk with a unique UUID, and exposes retrieval through both a REST API and a CLI.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Custom script language</h4>
+        <p>
+          Each line in a script defines a named variable as the result of a transformation applied to prior
+          variables. The parser was built entirely from scratch — no parsing libraries.
+        </p>
+        <div class="code">
+          <div class="code-label">Example script</div>
+          <pre>prices    = Fetch{OneMinuteGoldPrices}{}
+fast      = ExponentialMovingAverage{0.3}{prices}
+slow      = SimpleMovingAverage{5}{prices}
+entry     = CrossAbove{}{fast, slow}
+exit      = CrossAbove{}{slow, fast}
+portfolio = PortfolioSimulation{10000}{entry, exit, prices}</pre>
+        </div>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Transformations implemented</h4>
+        <ul class="list">
+          <li><strong>Fetch</strong> — reads named price series from CSV (gold, silver, bitcoin, ethereum at 1-min intervals)</li>
+          <li><strong>SimpleMovingAverage</strong> — sliding window average over a configurable window</li>
+          <li><strong>ExponentialMovingAverage</strong> — exponentially weighted average with configurable alpha</li>
+          <li><strong>RateOfChange</strong> — percentage change over a configurable period</li>
+          <li><strong>CrossAbove</strong> — signal indicator returning 1 when series A crosses above series B</li>
+          <li><strong>ConstantSeries</strong> — constant value series matched to a reference length</li>
+          <li><strong>PortfolioSimulation</strong> — simulates buy/sell using entry/exit signals, tracking net worth over time</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Architecture &amp; design</h4>
+        <ul class="list">
+          <li>6-module layered architecture with strict separation of concerns — each module has a single clear responsibility</li>
+          <li>Dual interface design: both the REST API (Flask) and the CLI (argparse) are thin layers on top of the same service — core logic is written once and reused across both</li>
+          <li>UUID-identified JSON persistence — results survive server restarts</li>
+          <li><strong>REST API:</strong> POST /execute (run script → UUID), GET /view/&lt;id&gt;?items=var1&amp;var2 (retrieve timeseries)</li>
+          <li><strong>CLI:</strong> python cli.py execute | python cli.py view --id &lt;uuid&gt; var1 var2</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Highlights</h4>
+        <ul class="list">
+          <li>Built for a real fintech company (Edgebot) as a competitive internship assessment</li>
+          <li>Custom script language parser built from scratch — no libraries</li>
+          <li>Implements real financial concepts: moving averages, momentum indicators, crossover signals, portfolio simulation</li>
+          <li>Clean layered architecture assessed on software engineering quality, not just correctness</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <span class="btn btn--quiet">Private repository</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 05 · Fertility & Uncertainty ───────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-fertility" role="dialog" aria-modal="true" aria-labelledby="t-fertility">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 05</span>
+        <h2 class="dlg-title" id="t-fertility">Political &amp; Economic Uncertainty and US Fertility Rates</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Python</span><span class="tag">Data Science</span><span class="tag">scikit-learn</span><span class="tag">statsmodels</span><span class="tag">Jupyter</span>
+      </div>
+
+      <!-- PHOTO: add images/fertility_1.png … _3.png, then uncomment this block
+      <div class="dlg-figs">
+        <img data-src="images/fertility_1.png" alt="Fertility analysis chart 1" onerror="this.classList.add('img-failed')">
+        <img data-src="images/fertility_2.png" alt="Fertility analysis chart 2" onerror="this.classList.add('img-failed')">
+        <img data-src="images/fertility_3.png" alt="Fertility analysis chart 3" onerror="this.classList.add('img-failed')">
+      </div>
+      -->
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          A data science capstone (CMPS 262, AUB, Spring 2025-2026) investigating whether political
+          polarization and economic uncertainty suppress US fertility rates. The study covers 1990–2024
+          using 9 merged datasets from sources including the World Bank, FRED, the Baker–Bloom–Davis EPU index,
+          and Pew Research Center — building a 35-row annual master dataset and running a full ML pipeline.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Full pipeline</h4>
+        <ul class="list">
+          <li><strong>Data cleaning:</strong> Wide-to-long melting (World Bank), quarterly-to-annual aggregation (FRED), multi-header Excel parsing (EPU), stacked demographic table extraction (voter turnout), outer-merge into a master dataset (35 rows × 22 columns)</li>
+          <li><strong>Feature engineering:</strong> Log transformations (6 right-skewed variables), year-over-year delta features (detrending spurious shared time trends), a custom weighted EPU composite index (r = −0.455 with fertility), the Misery Index, EPU regime bins, an election year flag, lag features (EPU healthcare lag-1 achieves r = −0.527, the strongest predictor), an EPU × unemployment interaction, and PCA on 9 EPU sub-indices (PC1 explains 49.4% of variance)</li>
+          <li><strong>Feature selection:</strong> Pearson filter → VIF check (all &lt;2.5) → 4-round backward elimination → 3 final features</li>
+          <li><strong>Modelling:</strong> OLS, Ridge, Lasso, Random Forest — all using Leave-One-Out CV (chosen because n = 33)</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Results</h4>
+        <ul class="list">
+          <li>OLS (primary model): LOO-RMSE = 0.117, full R² = 0.50, Adj. R² = 0.45 — beats the mean-prediction baseline by 20%</li>
+          <li>All linear models match (RMSE = 0.117); Random Forest is slightly worse, confirming that linear structure is appropriate for this dataset</li>
+          <li>OLS equation: Fertility = 1.924 − 0.140·log(EPU) − 0.063·ΔGDP% + 0.073·Misery Index</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Key findings</h4>
+        <ul class="list">
+          <li><strong>EPU (β = −0.140, p &lt; 0.001):</strong> Strongest predictor — higher policy uncertainty leads to lower fertility. Healthcare and entitlement sub-categories dominate; uncertainty about health coverage and childcare subsidies delays family formation.</li>
+          <li><strong>ΔGDP% (β = −0.063, p = 0.007):</strong> Counterintuitive negative sign — economic booms raise the opportunity cost of having children.</li>
+          <li><strong>Misery Index (β = +0.073, p = 0.005):</strong> Positive sign — higher unemployment and inflation are associated with slightly higher fertility ("now or never" / reduced opportunity cost effect).</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/Amr-El-Masri" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 06 · AUBoutique ────────────────────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-auboutique" role="dialog" aria-modal="true" aria-labelledby="t-auboutique">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 06</span>
+        <h2 class="dlg-title" id="t-auboutique">AUBoutique — The AUB Marketplace</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Python</span><span class="tag">TCP/IP</span><span class="tag">SQLite</span><span class="tag">Multithreading</span>
+      </div>
+
+      <div class="dlg-figs">
+        <img data-src="images/auboutique_login_1.jpeg" alt="AUBoutique login screen" width="794" height="656"
+             onerror="this.classList.add('img-failed')">
+        <img data-src="images/auboutique_login_2.jpeg" alt="AUBoutique product listings" width="790" height="652"
+             onerror="this.classList.add('img-failed')">
+        <img data-src="images/auboutique_registration_1.jpeg" alt="AUBoutique registration screen" width="792" height="1048"
+             onerror="this.classList.add('img-failed')">
+        <img data-src="images/auboutique_registration_2.jpeg" alt="AUBoutique sell screen" width="790" height="1048"
+             onerror="this.classList.add('img-failed')">
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          AUBoutique is a full-stack marketplace application designed for the American University of
+          Beirut community. The platform enables students to buy, sell, and exchange items within a
+          trusted university network, encouraging sustainable consumption and reducing waste.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Architecture</h4>
+        <p>
+          The system uses a hybrid client–server and peer-to-peer architecture. Core services
+          (authentication, product management, messaging, database) are handled by a multithreaded
+          TCP server, while P2P communication allows direct user chat without server relay.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Key features</h4>
+        <ul class="list">
+          <li>Secure user authentication with bcrypt password hashing</li>
+          <li>Concurrent server and client handling via multithreading</li>
+          <li>Marketplace with product listings, search, filtering, and ratings</li>
+          <li>Image upload and download using chunked TCP transfers</li>
+          <li>Direct peer-to-peer and server-based messaging</li>
+          <li>Creative budgeting feature to help students manage spending</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Technologies</h4>
+        <ul class="list">
+          <li>Python (sockets, multithreading)</li>
+          <li>TCP/IP networking</li>
+          <li>SQLite for database management</li>
+          <li>bcrypt for secure password hashing</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/Amr-El-Masri/AUBoutique" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 07 · GRAND Decoder ─────────────────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-grand" role="dialog" aria-modal="true" aria-labelledby="t-grand">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 07</span>
+        <h2 class="dlg-title" id="t-grand">Optimizing a Pipelined Datapath for GRAND</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">Verilog HDL</span><span class="tag">RISC-V</span><span class="tag">Hardware Design</span>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          This project focuses on the design and optimization of the Guessing Random Additive Noise
+          Decoding (GRAND) algorithm for forward error correction. GRAND is a noise-centric,
+          code-agnostic decoding approach that recovers transmitted data by guessing likely noise
+          patterns rather than enumerating codewords. Implemented in behavioral Verilog and evaluated
+          on a (7,4) Hamming code.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Technical summary</h4>
+        <ul class="list">
+          <li>Target code: (7,4) Hamming code</li>
+          <li>Decoding method: Hard GRAND</li>
+          <li>Implementation: behavioral Verilog</li>
+          <li>Verification: Icarus Verilog, EDA Playground</li>
+          <li>Architectures: sequential baseline + five-stage pipeline</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Core components</h4>
+        <ul class="list">
+          <li><strong>NEP generator:</strong> Generates noise vectors in increasing Hamming weight order</li>
+          <li><strong>XOR module:</strong> Applies guessed noise to compute candidate codewords</li>
+          <li><strong>Codebook membership check:</strong> Validates candidates via syndrome checking</li>
+          <li><strong>Control unit:</strong> Tracks guesses and enforces the abandonment threshold</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Algorithm</h4>
+        <div class="code">
+          <div class="code-label">Hard GRAND — pseudocode</div>
+          <pre>Require: received bits ĉ; noise function Π; threshold B
+1: k ← 0
+2: while k &lt; 2^N do
+3:   k ← k + 1
+4:   w ← Π(k)        ▷ kth likely noise sequence
+5:   if ĉ ⊖ w ∈ C or k = B then
+6:     c̄_GRAND ← ĉ ⊖ w
+7:     return c̄_GRAND
+8:   end if
+9: end while</pre>
+        </div>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Performance</h4>
+        <ul class="list">
+          <li>Sequential GRAND latency: ~5–7 cycles per message</li>
+          <li>Pipelined GRAND latency: ~6–8 cycles per message</li>
+          <li>The pipelined design significantly outperforms for batch/stream decoding</li>
+        </ul>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/Amr-El-Masri/GRAND-decoder" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 08 · Portfolio Website ─────────────────────────────────────────── -->
+<div class="dlg-scrim" id="dlg-website" role="dialog" aria-modal="true" aria-labelledby="t-website">
+  <div class="dlg">
+    <div class="dlg-grab" aria-hidden="true"></div>
+    <div class="dlg-head">
+      <div class="dlg-headings">
+        <span class="dlg-num">Project 08</span>
+        <h2 class="dlg-title" id="t-website">Personal Portfolio Website</h2>
+      </div>
+      <button class="dlg-close" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="dlg-body">
+      <div class="tags dlg-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Canvas</span>
+      </div>
+
+      <div class="dlg-figs">
+        <img data-src="images/website_code_snippet.png" alt="Portfolio source code snippet" width="507" height="351"
+             onerror="this.classList.add('img-failed')">
+        <img data-src="images/website_code_snippet_2.png" alt="Portfolio source code snippet" width="447" height="361"
+             onerror="this.classList.add('img-failed')">
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Overview</h4>
+        <p>
+          This personal portfolio website was built to showcase my skills, experience, and projects
+          in a professional format. Built with HTML, CSS, and JavaScript, it features a responsive
+          design that adapts to mobile, tablet, and desktop screens — with no framework and no build step.
+        </p>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Key features</h4>
+        <ul class="list">
+          <li>Mobile-first responsive layout</li>
+          <li>Interactive navigation with a full-height mobile drawer</li>
+          <li>Dark, token-driven design system</li>
+          <li>Custom project detail sheets — bottom sheets on mobile, dialogs on desktop</li>
+          <li>An interactive Canvas hero visualising hybrid graph + vector retrieval</li>
+        </ul>
+      </div>
+
+      <div class="dlg-sec">
+        <h4>Implementation detail</h4>
+        <div class="code">
+          <div class="code-label">CSS — hamburger animation</div>
+          <pre>.burger.is-open span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+.burger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+.burger.is-open span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}</pre>
+        </div>
+      </div>
+
+      <div class="dlg-actions">
+        <a href="https://github.com/Amr-El-Masri/my-website" target="_blank" rel="noopener" class="btn btn--primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="hero-field.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
